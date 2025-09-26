@@ -1,0 +1,26 @@
+.heading{
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    font-size: 30px;
+    background-color: #e30808;
+    text-align: center;
+}
+.heading:hover{
+    transform: scale(1.7);
+}
+.heading:active{
+    transform: scale(0.4);
+}
+.container{
+    display: flex;
+}
+.box{
+    background-color: aquamarine;
+    padding: 10px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    margin: 10px;
+    width: 90px;
+    height: 90px;
+}

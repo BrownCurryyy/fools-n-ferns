@@ -1,0 +1,112 @@
+/* homee pageee and buttonsss */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffbea;
+    color: #afd205;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+   h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #6a994e;
+  }
+  .tagline {
+    font-size: 1rem;
+    color: #a68a64;
+    margin-top: 5px;
+  }
+  .main-content {
+    padding: 30px 20px;
+  }
+  .flower-img {
+    width: 250px;
+    border-radius: 12px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  .btn {
+    background-color: #f1c453;
+    color: #3e3e2c;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+  .background-image {
+    width: 90%;
+    max-width: 500px;
+    border-radius: 14px;
+    margin: 30px auto;
+    display:flex;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+
+/*flower card about pagee*/
+  .flower-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+  }
+  
+  .flower-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 15px;
+    color: #3a5a40;
+    transition: transform 0.3s ease;
+  }
+  
+  .flower-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .flower-card h3 {
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #a3c36d;
+  }
+  
+  .flower-msg {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #5f7a4e;
+  }
+  /*submit page*/
+  table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #fff8f0;
+  font-size: 16px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px 15px;
+  text-align: center;
+}
+
+  
+/*header and footer*/
+  header {
+    background-color: #fcdc4d;
+    padding: 20px;
+    border-bottom: 3px solid #d4c48f;
+  }
+    footer {
+    background-color: #4a3c31;
+    padding: 15px;
+    font-size: 0.9rem;
+    color: #ffffff;
+    border-top: 2px solid #c5bd9a;
+  }
